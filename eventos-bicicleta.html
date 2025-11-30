@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eventos de Bicicleta | EcoMobilidade</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+  <style>
+    /* Estilo adicional para feedback visual */
+    .btn-outline.active {
+      background-color: #4CAF50;
+      color: white;
+    }
+    
+    .event-actions .btn-primary.joined {
+      background-color: #6c757d;
+      cursor: default;
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="container header-flex">
+      <a href="index.html" class="logo">
+        <img src="Imagens/logo.png" alt="EcoMobilidade" style="height:40px; vertical-align: middle; margin-right: 8px;">
+        EcoMobilidade
+      </a>
+
+      <nav>
+        <ul class="nav-list">
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link">
+              Projeto <i class="fas fa-caret-down"></i>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="eventos-bicicleta.html">Eventos de Bicicleta</a></li>
+              <li><a href="criar-boleias.html">Criar Boleias</a></li>
+              <li><a href="transportes-publicos.html">Transportes Públicos</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link">
+              Perfil do Utilizador <i class="fas fa-caret-down"></i>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="profile.html">Ver Perfil</a></li>
+              <li><a href="edit-profile.html">Editar Perfil</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <input type="text" placeholder="Pesquisa" class="search-input"/>
+        <a href="login.html" class="btn btn-primary">Login</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+    <section class="category-header">
+      <div class="category-title">
+        <i class="fas fa-bicycle"></i>
+        <h1>Eventos de Bicicleta</h1>
+      </div>
+      <p>Junta-te a passeios sustentáveis ou cria o teu próprio evento ciclável.</p>
+    </section>
+
+    <div class="category-content">
+      <!-- Eventos Disponíveis -->
+      <section class="events-list">
+        <h2>Próximos Eventos <span class="badge">12</span></h2>
+        
+        <div class="filter-bar">
+          <div class="filter-options">
+            <button class="btn btn-outline active" data-filter="all">Todos</button>
+            <button class="btn btn-outline" data-filter="weekend">Este fim-de-semana</button>
+            <button class="btn btn-outline" data-filter="week">Próximos 7 dias</button>
+          </div>
+          <div class="search-events">
+            <input type="text" placeholder="Procurar eventos..." id="event-search">
+            <button class="btn btn-primary" id="search-btn"><i class="fas fa-search"></i></button>
+          </div>
+        </div>
+
+        <div class="event-cards">
+          <!-- Evento 1 -->
+          <div class="event-card" data-date="2023-06-15" data-level="beginner">
+            <div class="event-date">
+              <span class="day">15</span>
+              <span class="month">Jun</span>
+            </div>
+            <div class="event-info">
+              <h3>Passeio Noturno pela Marginal</h3>
+              <p><i class="fas fa-map-marker-alt"></i> Lisboa, Parque das Nações</p>
+              <p><i class="far fa-clock"></i> 20:00 - 23:00 (3h)</p>
+              <p><i class="fas fa-bicycle"></i> Nível: Iniciante</p>
+              <div class="event-meta">
+                <span class="participants"><i class="fas fa-users"></i> <span class="current-participants">24</span>/<span class="max-participants">30</span></span>
+                <span class="distance">15km</span>
+              </div>
+            </div>
+            <div class="event-actions">
+              <button class="btn btn-primary join-btn" data-event="1">Aderir</button>
+              <button class="btn btn-outline details-btn" data-event="1">Detalhes</button>
+            </div>
+          </div>
+
+          <!-- Evento 2 -->
+          <div class="event-card" data-date="2023-06-22" data-level="advanced">
+            <div class="event-date">
+              <span class="day">22</span>
+              <span class="month">Jun</span>
+            </div>
+            <div class="event-info">
+              <h3>Serra da Estrela - Desafio Montanha</h3>
+              <p><i class="fas fa-map-marker-alt"></i> Guarda, Covilhã</p>
+              <p><i class="far fa-clock"></i> 08:00 - 18:00 (10h)</p>
+              <p><i class="fas fa-bicycle"></i> Nível: Avançado</p>
+              <div class="event-meta">
+                <span class="participants"><i class="fas fa-users"></i> <span class="current-participants">8</span>/<span class="max-participants">15</span></span>
+                <span class="distance">45km</span>
+              </div>
+            </div>
+            <div class="event-actions">
+              <button class="btn btn-primary join-btn" data-event="2">Aderir</button>
+              <button class="btn btn-outline details-btn" data-event="2">Detalhes</button>
+            </div>
+          </div>
+
+          <!-- Evento 3 -->
+          <div class="event-card" data-date="2023-06-30" data-level="family">
+            <div class="event-date">
+              <span class="day">30</span>
+              <span class="month">Jun</span>
+            </div>
+            <div class="event-info">
+              <h3>Pedalada Familiar do Porto</h3>
+              <p><i class="fas fa-map-marker-alt"></i> Porto, Foz do Douro</p>
+              <p><i class="far fa-clock"></i> 10:00 - 12:30 (2.5h)</p>
+              <p><i class="fas fa-bicycle"></i> Nível: Familiar</p>
+              <div class="event-meta">
+                <span class="participants"><i class="fas fa-users"></i> <span class="current-participants">12</span>/<span class="max-participants">50</span></span>
+                <span class="distance">8km</span>
+              </div>
+            </div>
+            <div class="event-actions">
+              <button class="btn btn-primary join-btn" data-event="3">Aderir</button>
+              <button class="btn btn-outline details-btn" data-event="3">Detalhes</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="pagination">
+          <button class="btn btn-outline" id="prev-page"><i class="fas fa-chevron-left"></i></button>
+          <button class="btn btn-outline active page-btn" data-page="1">1</button>
+          <button class="btn btn-outline page-btn" data-page="2">2</button>
+          <button class="btn btn-outline page-btn" data-page="3">3</button>
+          <button class="btn btn-outline" id="next-page"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </section>
+
+      <!-- Criar Novo Evento -->
+      <section class="create-event">
+        <h2>Criar Novo Evento</h2>
+        <form class="event-form" id="new-event-form">
+          <div class="form-group">
+            <label for="event-title">Título do Evento</label>
+            <input type="text" id="event-title" placeholder="Ex: Passeio Noturno pela Marginal" required>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="event-date">Data</label>
+              <input type="date" id="event-date" required>
+            </div>
+            <div class="form-group">
+              <label for="event-time">Hora</label>
+              <input type="time" id="event-time" required>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="event-location">Localização</label>
+            <input type="text" id="event-location" placeholder="Local de encontro" required>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="event-distance">Distância (km)</label>
+              <input type="number" id="event-distance" min="1" required>
+            </div>
+            <div class="form-group">
+              <label for="event-level">Nível</label>
+              <select id="event-level" required>
+                <option value="beginner">Iniciante</option>
+                <option value="intermediate">Intermediário</option>
+                <option value="advanced">Avançado</option>
+                <option value="family">Familiar</option>

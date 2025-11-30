@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EcoMobilidade</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="container header-flex">
+      <a href="index.html" class="logo">
+        <img src="Imagens/logo.png" alt="EcoMobilidade" style="height:40px; vertical-align: middle; margin-right: 8px;">
+        EcoMobilidade
+      </a>
+
+      <nav>
+        <ul class="nav-list">
+          <li class="nav-item dropdown">
+  <a href="#" class="nav-link">
+    Projeto <i class="fas fa-caret-down"></i>
+  </a>
+  <ul class="dropdown-menu">
+    <li><a href="eventos-bicicleta.html">Eventos de Bicicleta</a></li>
+    <li><a href="criar-boleias.html">Criar Boleias</a></li>
+    <li><a href="transportes-publicos.html">Transportes Públicos</a></li>
+  </ul>
+</li>
+
+          </li>
+
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link">
+              Perfil do Utilizador <i class="fas fa-caret-down"></i>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="profile.html">Ver Perfil</a></li>
+              <li><a href="edit-profile.html">Editar Perfil</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <input type="text" placeholder="Pesquisa" class="search-input"/>
+        <a href="login.html" class="btn btn-primary">Login</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1>Promoção de EcoMobilidade</h1>
+        <p>Incentivo a práticas de transporte sustentável como partilha de boleias, uso de bicicletas e transportes públicos.</p>
+        <div class="hero-buttons">
+          <a href="#categorias" class="btn btn-primary">Participar</a>
+          <a href="#categorias" class="btn btn-outline">Saber mais</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="Imagens/principal.png" alt="EcoMobilidade" style="width:500px;; height:auto; border-radius: 8px;">
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIAS / CARDS -->
+  <section id="categorias" class="container cards-section">
+    <h2>Categorias</h2>
+    <div class="cards-grid">
+      <div class="card" id="eventos-bicicleta">
+        <i class="fas fa-bicycle card-icon"></i>
+        <h3>Eventos de Bicicleta</h3>
+        <p>Junta-te a passeios sustentáveis e descobre novas rotas ecológicas.</p>
+        <a href="eventos-bicicleta.html" class="btn btn-primary" style="margin-top: 15px;">Aderir</a>
+      </div>
+      <div class="card" id="criar-boleias">
+        <i class="fas fa-car-side card-icon"></i>
+        <h3>Criar Boleias</h3>
+        <p>Partilha a tua viagem, reduz a pegada de carbono e faz novas amizades.</p>
+        <a href="criar-boleias.html" class="btn btn-primary" style="margin-top: 15px;">Aderir</a>
+      </div>
+      <div class="card" id="transportes-publicos">
+        <i class="fas fa-bus-alt card-icon"></i>
+        <h3>Transportes Públicos</h3>
+        <p>Encontra horários, rotas e recomendações de transportes coletivos.</p>
+        <a href="transportes-publicos.html" class="btn btn-primary" style="margin-top: 15px;">Aderir</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="container newsletter-grid">
+      <div>
+        <h2>Recebe newsletters e promoções</h2>
+        <p>Inscreve o teu email e mantem-te a par das novidades.</p>
+      </div>
+      <form id="newsletterForm" class="newsletter-form">
+        <input type="email" id="newsletterEmail" placeholder="o teu email@exemplo.com" required/>
+        <button type="submit" class="btn btn-primary">Aderir</button>
+      </form>
+      <div id="newsletterMessage" class="newsletter-message" style="display: none;"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="logo">
+          <img src="Imagens/logobranco.png" alt="EcoMobilidade" style="height:32px; vertical-align: middle; margin-right: 8px;">
+          EcoMobilidade
+        </a>
+        <p>Portugal, Coimbra 3045-093</p>
+      </div>
+      <div class="footer-col">
+        <h4>Projeto</h4>
+        <ul>
+          <li><a href="#">Como funciona</a></li>
+          <li><a href="#">Junta-te a nós</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Sobre nós</h4>
+        <ul>
+          <li><a href="#">Contactos</a></li>
+          <li><a href="#">Privacidade</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Sitemap</h4>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="profile.html">Perfil</a></li>
+          <li><a href="eventos-bicicleta.html">Eventos Bicicleta</a></li>
+          <li><a href="criar-boleias.html">Criar Boleias</a></li>
+          <li><a href="transportes-publicos.html">Transportes Públicos</a></li>
+        </ul>
+      </div>
+      <div class="footer-col social-col">
+        <h4>Centro de Ajuda</h4>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

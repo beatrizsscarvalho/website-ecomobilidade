@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EcoMobilidade — Editar Perfil</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://kit.fontawesome.com/your-kit-id.js" crossorigin="anonymous" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header-flex container">
+    <a href="index.html" class="logo"><i class="fas fa-leaf"></i> EcoMobilidade</a>
+  </header>
+
+  <main class="container profile-container">
+    <h2>Editar Perfil</h2>
+    <form id="editProfileForm" class="profile-form">
+      <div class="form-group">
+        <label>Nome</label>
+        <input type="text" id="edit-name" name="nome" class="input-field" required/>
+      </div>
+      <div class="form-group">
+        <label>Apelido</label>
+        <input type="text" id="edit-apelido" name="apelido" class="input-field" required/>
+      </div>
+      <div class="form-group">
+        <label>E-mail</label>
+        <input type="email" id="edit-email" name="email" class="input-field" required readonly/>
+      </div>
+      <div class="form-group">
+        <label>Telefone</label>
+        <input type="text" id="edit-telefone" name="telefone" class="input-field"/>
+      </div>
+      <div class="form-group">
+        <label>Localização</label>
+        <input type="text" id="edit-localizacao" name="localizacao" class="input-field"/>
+      </div>
+      <div class="form-group">
+        <label>Transporte Principal</label>
+        <select id="edit-transporte" name="transporte" class="input-field">
+          <option value="bicicleta">Bicicleta</option>
+          <option value="transporte_publico">Transporte Público</option>
+          <option value="caminhada">Caminhada</option>
+          <option value="carro_partilhado">Carro Partilhado</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Nova Password (opcional)</label>
+        <input type="password" id="edit-password" name="password" class="input-field"/>
+      </div>
+      <div class="profile-actions">
+        <button type="submit" class="btn btn-primary">Guardar Alterações</button>
+        <a href="profile.html" class="btn btn-outline">Cancelar</a>
+      </div>
+    </form>
+    <div id="editMessage" class="message" style="display: none;"></div>
+  </main>
+</body>
+</html>

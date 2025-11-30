@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Criar Boleias | EcoMobilidade</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="container header-flex">
+      <a href="index.html" class="logo">
+        <img src="Imagens/logo.png" alt="EcoMobilidade" style="height:40px; vertical-align: middle; margin-right: 8px;">
+        EcoMobilidade
+      </a>
+      <nav>
+        <ul class="nav-list">
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link">
+              Projeto <i class="fas fa-caret-down"></i>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="eventos-bicicleta.html">Eventos de Bicicleta</a></li>
+              <li><a href="criar-boleias.html">Criar Boleias</a></li>
+              <li><a href="transportes-publicos.html">Transportes Públicos</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a href="#" class="nav-link">
+              Perfil do Utilizador <i class="fas fa-caret-down"></i>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="profile.html">Ver Perfil</a></li>
+              <li><a href="edit-profile.html">Editar Perfil</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <input type="text" placeholder="Pesquisa" class="search-input"/>
+        <a href="login.html" class="btn btn-primary">Login</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+    <section class="category-header">
+      <div class="category-title">
+        <i class="fas fa-car-side"></i>
+        <h1>Criar Boleias</h1>
+      </div>
+      <p>Partilhe a sua viagem ou encontre boleias disponíveis para o seu destino.</p>
+    </section>
+
+    <div class="category-content">
+      <!-- Boleias Disponíveis -->
+      <section class="rides-list">
+        <h2>Boleias Disponíveis <span class="badge">0</span></h2>
+        
+        <div class="filter-bar">
+          <div class="filter-options">
+            <button class="btn btn-outline active">Hoje</button>
+            <button class="btn btn-outline">Amanhã</button>
+            <button class="btn btn-outline">Próxima semana</button>
+          </div>
+          <div class="search-rides">
+            <input type="text" placeholder="Procurar boleias...">
+            <button class="btn btn-primary"><i class="fas fa-search"></i></button>
+          </div>
+        </div>
+
+        <div class="ride-cards">
+          <!-- Os cards são gerados dinamicamente pelo JS -->
+        </div>
+
+        <div class="pagination">
+          <button class="btn btn-outline"><i class="fas fa-chevron-left"></i></button>
+          <button class="btn btn-outline active">1</button>
+          <button class="btn btn-outline">2</button>
+          <button class="btn btn-outline"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </section>
+
+      <!-- Criar Nova Boleia -->
+      <section class="create-event">
+        <div class="create-event-header">
+          <h2><i class="fas fa-plus-circle"></i> Criar Nova Boleia</h2>
+          <p>Partilha o teu trajeto e permite que outros se juntem à tua viagem!</p>
+        </div>
+        
+        <form class="event-form">
+          <div class="form-group">
+            <label for="event-title">Origem para Destino</label>
+            <input type="text" id="event-title" placeholder="Ex: Lisboa para Porto" required>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="event-date"><i class="far fa-calendar-alt"></i> Data</label>
+              <input type="date" id="event-date" required>
+            </div>
+            <div class="form-group">
+              <label for="event-time"><i class="far fa-clock"></i> Hora</label>
+              <input type="time" id="event-time" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="event-max"><i class="fas fa-users"></i> Nº de lugares</label>
+              <input type="number" id="event-max" min="1" value="3" required>
+            </div>
+            <div class="form-group">
+              <label for="event-preco"><i class="fas fa-euro-sign"></i> Preço por pessoa (€)</label>
+              <input type="number" id="event-preco" min="1" value="10" required>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-lg">
+              <i class="fas fa-calendar-plus"></i> Criar Boleia
+            </button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="logo">
+          <img src="Imagens/logobranco.png" alt="EcoMobilidade" style="height:32px; vertical-align: middle; margin-right: 8px;">
+          EcoMobilidade
+        </a>
+        <p>Portugal, Coimbra 3045-093</p>
+      </div>
+      <div class="footer-col">
+        <h4>Projeto</h4>
+        <ul>
+          <li><a href="#">Como funciona</a></li>
+          <li><a href="#">Junta-te a nós</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Sobre nós</h4>
+        <ul>
+          <li><a href="#">Contactos</a></li>
+          <li><a href="#">Privacidade</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Sitemap</h4>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="profile.html">Perfil</a></li>
+          <li><a href="eventos-bicicleta.html">Eventos Bicicleta</a></li>
+          <li><a href="criar-boleias.html">Criar Boleias</a></li>
+          <li><a href="transportes-publicos.html">Transportes Públicos</a></li>
+        </ul>
+      </div>
+      <div class="footer-col social-col">
+        <h4>Centro de Ajuda</h4>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGA O TEU SCRIPT -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EcoMobilidade — Perfil</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://kit.fontawesome.com/your-kit-id.js" crossorigin="anonymous" defer></script>
+  <script src="script.js" defer></script>
+  <style>
+    :root {
+      --primary-color: #4CAF50;
+      --secondary-color: #2E7D32;
+      --background-color: #f5f5f5;
+      --card-color: #ffffff;
+      --text-color: #333333;
+      --light-text: #777777;
+    }
+    
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--background-color);
+      color: var(--text-color);
+      margin: 0;
+      padding: 0;
+    }
+    
+    .profile-container {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 2rem;
+      background-color: var(--card-color);
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    
+    .profile-header {
+      display: flex;
+      align-items: center;
+      margin-bottom: 2rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid #eee;
+    }
+    
+    .profile-picture {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid var(--primary-color);
+      margin-right: 2rem;
+    }
+    
+    .profile-info {
+      flex: 1;
+    }
+    
+    .profile-name {
+      font-size: 1.8rem;
+      margin: 0;
+      color: var(--secondary-color);
+    }
+    
+    .profile-email {
+      color: var(--light-text);
+      margin: 0.5rem 0;
+    }
+    
+    .profile-stats {
+      display: flex;
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+    
+    .stat-item {
+      text-align: center;
+    }
+    
+    .stat-value {
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: var(--primary-color);
+    }
+    
+    .stat-label {
+      font-size: 0.9rem;
+      color: var(--light-text);
+    }
+    
+    .profile-details {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+    
+    .detail-card {
+      background-color: #f9f9f9;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+    
+    .detail-title {
+      font-size: 1.1rem;
+      margin-top: 0;
+      margin-bottom: 1rem;
+      color: var(--secondary-color);
+      border-bottom: 2px solid var(--primary-color);
+      padding-bottom: 0.5rem;
+    }
+    
+    .detail-item {
+      margin-bottom: 1rem;
+    }
+    
+    .detail-label {
+      font-weight: bold;
+      display: block;
+      margin-bottom: 0.3rem;
+      color: var(--text-color);
+    }
+    
+    .detail-value {
+      color: var(--light-text);
+    }
+    
+    .profile-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+    
+    .btn {
+      padding: 0.8rem 1.5rem;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      border: none;
+    }
+    
+    .btn-primary {
+      background-color: var(--primary-color);
+      color: white;
+    }
+    
+    .btn-primary:hover {
+      background-color: var(--secondary-color);
+    }
+    
+    .btn-outline {
+      background-color: transparent;
+      border: 2px solid #e74c3c;
+      color: #e74c3c;
+    }
+    
+    .btn-outline:hover {
+      background-color: #e74c3c;
+      color: white;
+    }
+    
+    @media (max-width: 768px) {
+      .profile-header {
+        flex-direction: column;
+        text-align: center;
+      }
+      
+      .profile-picture {
+        margin-right: 0;
+        margin-bottom: 1rem;
+      }
+      
+      .profile-stats {
+        justify-content: center;
+      }
+      
+      .profile-actions {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="header-flex container">
+    <a href="index.html" class="logo"><i class="fas fa-leaf"></i> EcoMobilidade</a>
+    <button id="logoutBtn" class="btn btn-outline">Sair</button>
+  </header>
+
+  <main class="container profile-container">
+    <div class="profile-header">
+      <img src="Imagens/fotoperfil.jpeg" alt="Foto de Perfil" class="profile-picture" id="profilePicture">
+      <div class="profile-info">
+        <h1 class="profile-name" id="profileName"></h1>
+        <p class="profile-email" id="profileEmail"></p>
+        <div class="profile-stats">
+          <div class="stat-item">
+            <div class="stat-value">15</div>
+            <div class="stat-label">Viagens</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">87km</div>
+            <div class="stat-label">Percorridos</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">12kg</div>
+            <div class="stat-label">CO2 Poupa.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="profile-details">
+      <div class="detail-card">
+        <h2 class="detail-title">Informações Pessoais</h2>
+        <div class="detail-item">
+          <span class="detail-label">Nome Completo</span>
+          <span class="detail-value" id="fullName"></span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">E-mail</span>
+          <span class="detail-value" id="emailValue"></span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">Telefone</span>
+          <span class="detail-value" id="phoneValue"></span>
+        </div>
+      </div>
+
+      <div class="detail-card">
+        <h2 class="detail-title">Mobilidade</h2>
+        <div class="detail-item">
+          <span class="detail-label">Localização</span>
+          <span class="detail-value" id="locationValue"></span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">Transporte Principal</span>
+          <span class="detail-value" id="transportValue"></span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">Preferências</span>
+          <span class="detail-value">Eco-friendly, Rotas rápidas</span>
+        </div>
+      </div>
+
+      <div class="detail-card">
+        <h2 class="detail-title">Estatísticas</h2>
+        <div class="detail-item">
+          <span class="detail-label">Membro desde</span>
+          <span class="detail-value" id="memberSince">Maio 2025</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">Último login</span>
+          <span class="detail-value" id="lastLogin"></span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">Pontos Eco</span>
+          <span class="detail-value">1.245</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="profile-actions">
+      <button id="eliminarConta" class="btn btn-outline">Eliminar Conta</button>
+      <a href="edit-profile.html" class="btn btn-primary">Editar Perfil</a>
+    </div>
+  </main>
+</body>
+</html>

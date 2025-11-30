@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EcoMobilidade — Login/Registo</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://kit.fontawesome.com/your-kit-id.js" crossorigin="anonymous" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header-flex container">
+    <a href="index.html" class="logo"><i class="fas fa-leaf"></i> EcoMobilidade</a>
+  </header>
+
+  <main class="container profile-container">
+    <h2>Login / Registo</h2>
+    <form id="loginForm" class="profile-form">
+      <div class="form-group">
+        <input type="text" id="nome" name="nome" placeholder="Nome" required class="input-field"/>
+      </div>
+      <div class="form-group">
+        <input type="text" id="apelido" name="apelido" placeholder="Apelido" required class="input-field"/>
+      </div>
+      <div class="form-group">
+        <input type="email" id="email" name="email" placeholder="Email" required class="input-field"/>
+      </div>
+      <div class="form-group">
+        <input type="password" id="password" name="password" placeholder="Password" required class="input-field"/>
+      </div>
+      <div class="form-group">
+        <input type="text" id="telefone" name="telefone" placeholder="Telefone" class="input-field"/>
+      </div>
+      <div class="form-group">
+        <input type="text" id="localizacao" name="localizacao" placeholder="Localização" class="input-field"/>
+      </div>
+      <div class="form-group">
+        <select id="transporte" name="transporte" class="input-field">
+          <option value="">Selecione seu transporte principal</option>
+          <option value="bicicleta">Bicicleta</option>
+          <option value="transporte_publico">Transporte Público</option>
+          <option value="caminhada">Caminhada</option>
+          <option value="carro_partilhado">Carro Partilhado</option>
+        </select>
+      </div>
+      <div class="profile-actions">
+        <button type="submit" class="btn btn-primary">Entrar</button>
+      </div>
+    </form>
+    <div id="loginMessage" class="message" style="display: none;"></div>
+  </main>
+</body>
+</html>2
